@@ -1,2 +1,18 @@
-# apb-interface-with-spi
-Verification of APB Interface with SPI using SystemVerilog and UVM, including constrained-random testing, assertions, functional coverage, and protocol compliance checking. SPI master controller, and simulation-driven verification.
+#APB-SPI UVM Verification
+#Project Overview
+A UVM-based verification environment developed to verify communication between an APB interface and SPI peripheral.
+
+#Features
+UVM Testbench Architecture
+Driver, Monitor, Sequencer, Agent, Scoreboard
+Constrained-Random Verification
+SystemVerilog Assertions (SVA)
+Functional Coverage
+Protocol Compliance Checking
+#Tools Used
+SystemVerilog
+UVM
+QuestaSim
+Synopsys VCS
+Status
+🚧 Work In Progress
