@@ -1,8 +1,8 @@
-#APB-SPI UVM Verification
-#Project Overview
+# APB-SPI UVM Verification
+Project Overview
 A UVM-based verification environment developed to verify communication between an APB interface and SPI peripheral.
 
-#Features
+Features
 UVM Testbench Architecture
 Driver, Monitor, Sequencer, Agent, Scoreboard
 Constrained-Random Verification
